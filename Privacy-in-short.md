@@ -1,0 +1,11 @@
+# Privacy in short
+
+The full text is the [privacy policy](https://github.com/AnzouK/PhishLens/blob/main/PRIVACY.md). In short:
+
+- **What is sent:** only the email you scan (text, links, headers, attachments you choose), to the server set in [Settings](Settings).
+- **What the server keeps:** not your emails. They are analysed in memory and dropped. The server keeps link verdicts for 24 hours (to avoid checking the same link twice), the result of a scan for 24 hours (verdict and scores, keyed by a fingerprint of the email, not the email), and web-server logs (time, address, page) for 30 days.
+- **Third parties:** the links of a scanned email are checked against Google Safe Browsing, PhishTank, URLhaus and Spamhaus. They see the link, not the email.
+- **In your browser:** your scan history, reviews and settings, until you clear them or remove the extension.
+- **No account, no tracking, no ads, no cookies** on the website.
+
+Want nothing to leave your computer? Use a [local server](Running-your-own-server).

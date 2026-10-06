@@ -1,0 +1,41 @@
+# FAQ and troubleshooting
+
+## The "Scan with PhishLens" button does not appear
+
+Reload the Gmail or Outlook tab. If it still does not appear, check in `chrome://extensions` that PhishLens is turned on, and that the address is a supported one (`mail.google.com`, `outlook.office.com`, `outlook.office365.com`, `outlook.live.com`).
+
+## "Extension context invalidated"
+
+The extension was updated or reloaded while the tab was open. Reload the tab. Recent versions reconnect open tabs by themselves after an update.
+
+## "Server unreachable" or the scan never finishes
+
+- Open the popup, gear icon, **Test connection**.
+- With PhishLens Cloud: the server may be restarting (it comes back within a few minutes). The [website](https://anzouk.duckdns.org) shows "server online" when it is up.
+- With a local server: check that it is running and that the logs show `Model loaded on device=cpu`.
+
+## A real email was marked as phishing
+
+It happens, mostly with:
+
+- emails or documents not in English (the wording model reads English);
+- technical or security documents (pentest reports, password policies), whose vocabulary looks like phishing;
+- newsletters and notifications with many tracking links.
+
+Mark it **Wrong** in Insights. If a link was flagged by Google Safe Browsing, take it seriously even if the sender is known: the account may be compromised.
+
+## A phishing email was marked as safe
+
+Mark it **Wrong** in Insights and, if possible, report it to your provider (Gmail: **Report phishing** in the email menu). New phishing sites are often unknown to the lists for the first hours.
+
+## Does PhishLens read all my emails?
+
+No. It reads an email only when you click **Scan with PhishLens**, or, if you turned it on, when **Scan new emails automatically** scans unread emails in your inbox list. See [Privacy in short](Privacy-in-short).
+
+## Does it work on my phone?
+
+No. It is a desktop Chrome extension.
+
+## Is it free?
+
+Yes, and open source under the MIT licence.

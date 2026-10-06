@@ -1,0 +1,19 @@
+**[Home](Home)**
+
+**Getting started**
+- [Install](Installation)
+- [Gmail](Using-PhishLens-in-Gmail)
+- [Outlook](Using-PhishLens-in-Outlook)
+- [Read a verdict](Reading-a-verdict)
+
+**More**
+- [Attachments and files](Scanning-attachments-and-files)
+- [Settings](Settings)
+- [FAQ and troubleshooting](FAQ-and-troubleshooting)
+- [Privacy in short](Privacy-in-short)
+- [Your own server](Running-your-own-server)
+
+**Links**
+- [Website](https://anzouk.duckdns.org)
+- [Latest release](https://github.com/AnzouK/PhishLens/releases/latest)
+- [Report a problem](https://github.com/AnzouK/PhishLens/issues)
