@@ -2,6 +2,10 @@
 
 Open the popup and click the gear icon.
 
+## Language
+
+Pick the language of the interface, or **Automatic** to follow your browser. See [Languages](Languages).
+
 ## Backend: where emails are analysed
 
 | Option | What it means |
@@ -10,7 +14,7 @@ Open the popup and click the gear icon.
 | **Local backend (Docker)** | Your own server on this computer, `http://127.0.0.1:8000`. Emails never leave your machine. See [Running your own server](Running-your-own-server). |
 | **Custom URL** | Your own server elsewhere. Use an `https://` address: with `http://` to a remote machine, emails would cross the internet unencrypted, and the settings warn you. |
 
-**Test connection** checks that the chosen server answers.
+**Test connection** checks that the chosen server answers, and shows its version and the text model it runs, for example `Connected · server 1.16.0 · text model: DistilBERT (English)`. An older server answers `Connected · older server that does not report its version`: it works, it just does not say which version it is.
 
 ## Gmail options
 
@@ -31,3 +35,7 @@ The chart icon opens **Insights**:
 - **Export** as CSV or JSON, and **Clear** to delete the history.
 
 Export your history before removing the extension: removing it deletes everything it stored.
+
+## About
+
+At the bottom of the settings: a link to the source code, and the credits for the threat-intelligence services, models, libraries and datasets PhishLens relies on.

@@ -12,7 +12,15 @@ The extension was updated or reloaded while the tab was open. Reload the tab. Re
 
 - Open the popup, gear icon, **Test connection**.
 - With PhishLens Cloud: the server may be restarting (it comes back within a few minutes). The [website](https://anzouk.duckdns.org) shows "server online" when it is up.
-- With a local server: check that it is running and that the logs show `Model loaded on device=cpu`.
+- With a local server: check that it is running and that the logs show `Text model loaded from ...` (or open `http://127.0.0.1:8000/health`).
+
+## "Connected · older server that does not report its version"
+
+The server answers but runs a version from before 1.16, which did not report its version. Scans work normally.
+
+## How do I change the language?
+
+Gear icon, **Language**. See [Languages](Languages).
 
 ## A real email was marked as phishing
 

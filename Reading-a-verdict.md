@@ -30,7 +30,7 @@ Click it to see the words that weighed most in the wording score: red words push
 
 ## Known limits
 
-- The wording score is built for English. Emails and documents in other languages, or technical documents full of security words (passwords, accounts, credentials), can be over-scored.
+- The wording score is built for English. Emails and documents in other languages, or technical documents full of security words (passwords, accounts, credentials), can be over-scored (see [Languages](Languages)).
 - A brand-new phishing site that no list knows yet can pass the link checks.
 - PhishLens does not open links or run attachments: it reads them.
 

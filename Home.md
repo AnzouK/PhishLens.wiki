@@ -17,9 +17,11 @@ This wiki is for people who use PhishLens. Developers will find the architecture
 - [FAQ and troubleshooting](FAQ-and-troubleshooting)
 - [Privacy in short](Privacy-in-short)
 - [Running your own server](Running-your-own-server)
+- [Languages](Languages)
 
 ## Good to know
 
 - PhishLens is a second opinion. A "safe" verdict does not make a link safe to click if something feels off: check with the sender another way.
-- The text model reads English. Emails in other languages get a less reliable wording score until the multilingual model ships (see the [roadmap](https://github.com/AnzouK/PhishLens#roadmap)).
+- PhishLens is available in English, French, Portuguese, Spanish, German, Italian, Dutch and Hausa (gear icon, **Language**).
+- The wording model reads English. Emails in other languages get a less reliable wording score until the multilingual model ships; the link and sender checks work in every language (see [Languages](Languages)).
 - Found a wrong verdict? Mark it **Wrong** in the popup (Insights) and, if you can, [open an issue](https://github.com/AnzouK/PhishLens/issues) without pasting private content.

@@ -12,6 +12,7 @@
 - [FAQ and troubleshooting](FAQ-and-troubleshooting)
 - [Privacy in short](Privacy-in-short)
 - [Your own server](Running-your-own-server)
+- [Languages](Languages)
 
 **Links**
 - [Website](https://anzouk.duckdns.org)
