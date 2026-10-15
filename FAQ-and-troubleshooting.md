@@ -26,9 +26,11 @@ Gear icon, **Language**. See [Languages](Languages).
 
 It happens, mostly with:
 
-- emails or documents not in English (the wording model reads English);
+- emails or documents in a language the wording model was not tested on (see [Languages](Languages));
 - technical or security documents (pentest reports, password policies), whose vocabulary looks like phishing;
 - newsletters and notifications with many tracking links.
+
+Click **Wrong verdict? Report it** under the verdict: you see the text that would be sent, with names, addresses and numbers removed, and nothing leaves your browser until you confirm.
 
 Mark it **Wrong** in Insights. If a link was flagged by Google Safe Browsing, take it seriously even if the sender is known: the account may be compromised.
 

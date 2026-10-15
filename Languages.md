@@ -25,6 +25,6 @@ The Hausa translation is new and waiting for review by a native speaker. If a wo
 | Sender (SPF, DKIM, DMARC) | Yes |
 | Attachments: macros, archives, QR codes, file types | Yes |
 | Text read from images and scanned PDFs (OCR) | Most languages written in Latin, Cyrillic, Arabic, Chinese, Japanese, Korean or Devanagari script |
-| Wording score | Built for English today |
+| Wording score | 22 languages on PhishLens Cloud; tested on real phishing in English, French, German, Dutch, Portuguese and Spanish |
 
-The wording model currently in use was trained on English email, so the wording score of an email in another language is less reliable: it can be too high on a normal email, or too low on a phishing one. A multilingual model is being tested and will replace it once it does as well as the English one. Until then, give more weight to the links and sender checks, and to your own judgement.
+Since version 2.0, PhishLens Cloud reads the wording with a multilingual model trained on 22 languages. It has been checked on real phishing in English, French, German, Dutch, Portuguese and Spanish; in the other languages (Hausa or Yoruba, for example) its score is less proven, so give more weight to the links and sender checks there, and to your own judgement. Under each verdict, PhishLens shows the language it detected: confirm it or correct it, it helps measure how well each language is read. A server you run yourself uses the English model unless you choose the multilingual one.

@@ -14,7 +14,7 @@ Pick the language of the interface, or **Automatic** to follow your browser. See
 | **Local backend (Docker)** | Your own server on this computer, `http://127.0.0.1:8000`. Emails never leave your machine. See [Running your own server](Running-your-own-server). |
 | **Custom URL** | Your own server elsewhere. Use an `https://` address: with `http://` to a remote machine, emails would cross the internet unencrypted, and the settings warn you. |
 
-**Test connection** checks that the chosen server answers, and shows its version and the text model it runs, for example `Connected · server 2.0.0 · text model: DistilBERT (English)`. An older server answers `Connected · older server that does not report its version`: it works, it just does not say which version it is.
+**Test connection** checks that the chosen server answers, and shows its version and the text model it runs, for example `Connected · server 2.0.0 · text model: PhishLens multilingual r4`. An older server answers `Connected · older server that does not report its version`: it works, it just does not say which version it is.
 
 ## Gmail options
 

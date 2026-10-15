@@ -45,7 +45,7 @@ in an issue if you want the report deleted. See
 
 ## Known limits
 
-- The wording score is built for English. Emails and documents in other languages, or technical documents full of security words (passwords, accounts, credentials), can be over-scored (see [Languages](Languages)).
+- The wording score is less proven in languages the model was not tested on, and technical documents full of security words (passwords, accounts, credentials) can be over-scored (see [Languages](Languages)).
 - A brand-new phishing site that no list knows yet can pass the link checks.
 - PhishLens does not open links or run attachments: it reads them.
 
