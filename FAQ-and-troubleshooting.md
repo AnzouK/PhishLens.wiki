@@ -16,7 +16,7 @@ The extension was updated or reloaded while the tab was open. Reload the tab. Re
 
 ## "Connected · older server that does not report its version"
 
-The server answers but runs a version from before 1.16, which did not report its version. Scans work normally.
+The server answers but runs a version from before 2.0, which did not report its version. Scans work normally.
 
 ## How do I change the language?
 
@@ -44,6 +44,10 @@ No. It reads an email only when you click **Scan with PhishLens**, or, if you tu
 
 No. It is a desktop Chrome extension.
 
+## How do I help improve PhishLens?
+
+Mark verdicts **Right** or **Wrong** in Insights, report wrong verdicts with **Wrong verdict? Report it**, and if you agree, use **Share my statistics**. Nothing is sent without your confirmation.
+
 ## Is it free?
 
-Yes, and open source under the MIT licence.
+Yes, and free software under the GNU AGPL-3.0 licence.

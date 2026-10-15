@@ -23,4 +23,4 @@ Your scan history and settings are kept when you reload the extension, but remov
 
 ## Check the version
 
-The version is shown at the bottom of the popup, for example `v1.16.0`.
+The version is shown at the bottom of the popup, for example `v2.0.0`.

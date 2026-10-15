@@ -28,6 +28,21 @@ A high score is a warning sign, not a verdict on its own. PhishLens combines the
 
 Click it to see the words that weighed most in the wording score: red words push towards phishing, green words towards safe, a stronger colour means a stronger effect.
 
+## Language and "Wrong verdict?"
+
+Under the verdict, PhishLens says which language it detected. Click
+**Correct**, or **Not this language** and pick the right one: the answer
+stays in your history and helps improve detection if you share your
+statistics.
+
+**Wrong verdict? Report it** opens the text that would be sent, with
+names, your own name and address, email addresses, phone numbers, long
+numbers and the paths of links already removed. Delete anything else you
+want, tick the box and press **Send**: it goes to PhishLens Cloud with
+the verdict and the scores, nothing else. You get a reference; quote it
+in an issue if you want the report deleted. See
+[Privacy in short](Privacy-in-short).
+
 ## Known limits
 
 - The wording score is built for English. Emails and documents in other languages, or technical documents full of security words (passwords, accounts, credentials), can be over-scored (see [Languages](Languages)).
