@@ -15,7 +15,7 @@ The Hausa translation is new and waiting for review by a native speaker. If a wo
 
 ## The website
 
-[anzouk.duckdns.org](https://anzouk.duckdns.org) is available in the same eight languages: use the language button at the top right of any page. The privacy policy and the terms are translated too; the English version is the reference if the two ever differ.
+[phishlens.dev](https://phishlens.dev) is available in the same eight languages: use the language button at the top right of any page. The privacy policy and the terms are translated too; the English version is the reference if the two ever differ.
 
 ## Emails in other languages
 

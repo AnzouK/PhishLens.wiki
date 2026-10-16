@@ -10,7 +10,7 @@ Pick the language of the interface, or **Automatic** to follow your browser. See
 
 | Option | What it means |
 | --- | --- |
-| **PhishLens Cloud** (default) | The hosted server at `anzouk.duckdns.org`, over HTTPS. Nothing to install. Emails are analysed in memory and not stored (see [Privacy in short](Privacy-in-short)). |
+| **PhishLens Cloud** (default) | The hosted server at `phishlens.dev`, over HTTPS. Nothing to install. Emails are analysed in memory and not stored (see [Privacy in short](Privacy-in-short)). |
 | **Local backend (Docker)** | Your own server on this computer, `http://127.0.0.1:8000`. Emails never leave your machine. See [Running your own server](Running-your-own-server). |
 | **Custom URL** | Your own server elsewhere. Use an `https://` address: with `http://` to a remote machine, emails would cross the internet unencrypted, and the settings warn you. |
 

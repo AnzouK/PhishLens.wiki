@@ -15,6 +15,6 @@
 - [Languages](Languages)
 
 **Links**
-- [Website](https://anzouk.duckdns.org)
+- [Website](https://phishlens.dev)
 - [Latest release](https://github.com/AnzouK/PhishLens/releases/latest)
 - [Report a problem](https://github.com/AnzouK/PhishLens/issues)

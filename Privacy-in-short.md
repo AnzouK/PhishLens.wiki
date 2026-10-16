@@ -1,6 +1,6 @@
 # Privacy in short
 
-The full text is the [privacy policy](https://anzouk.duckdns.org/privacy.html), also available in [French](https://anzouk.duckdns.org/fr/privacy.html), [Portuguese](https://anzouk.duckdns.org/pt/privacy.html), [Spanish](https://anzouk.duckdns.org/es/privacy.html), [German](https://anzouk.duckdns.org/de/privacy.html), [Italian](https://anzouk.duckdns.org/it/privacy.html), [Dutch](https://anzouk.duckdns.org/nl/privacy.html) and [Hausa](https://anzouk.duckdns.org/ha/privacy.html). In short:
+The full text is the [privacy policy](https://phishlens.dev/privacy.html), also available in [French](https://phishlens.dev/fr/privacy.html), [Portuguese](https://phishlens.dev/pt/privacy.html), [Spanish](https://phishlens.dev/es/privacy.html), [German](https://phishlens.dev/de/privacy.html), [Italian](https://phishlens.dev/it/privacy.html), [Dutch](https://phishlens.dev/nl/privacy.html) and [Hausa](https://phishlens.dev/ha/privacy.html). In short:
 
 - **What is sent:** only the email you scan (text, links, headers, attachments you choose), to the server set in [Settings](Settings).
 - **What the server keeps:** not your emails. They are analysed in memory and dropped. The server keeps link verdicts for 24 hours (to avoid checking the same link twice), the result of a scan for 24 hours (verdict and scores, keyed by a fingerprint of the email, not the email), and web-server logs (time, address, page) for 30 days.
