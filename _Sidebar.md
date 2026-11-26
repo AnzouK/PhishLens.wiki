@@ -16,5 +16,6 @@
 
 **Links**
 - [Website](https://phishlens.dev)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/phishlens/bdglgccdgjdccemlnfpjlocfonhgdomk)
 - [Latest release](https://github.com/AnzouK/PhishLens/releases/latest)
 - [Report a problem](https://github.com/AnzouK/PhishLens/issues)

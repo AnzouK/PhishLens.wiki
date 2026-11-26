@@ -1,15 +1,22 @@
 # Install PhishLens
 
-PhishLens is not on the Chrome Web Store or addons.mozilla.org yet, so it is loaded by hand. It takes two minutes and works in Chrome, Edge, Brave and other Chromium browsers, and in Firefox 140 or later.
+PhishLens is on the [Chrome Web Store](https://chromewebstore.google.com/detail/phishlens/bdglgccdgjdccemlnfpjlocfonhgdomk) for Chrome, Edge, Brave and other Chromium browsers. Firefox 140 or later loads it by hand until it is on addons.mozilla.org.
 
-## Chrome, Edge, Brave
+## Chrome, Edge, Brave: from the Chrome Web Store
+
+1. Open [PhishLens on the Chrome Web Store](https://chromewebstore.google.com/detail/phishlens/bdglgccdgjdccemlnfpjlocfonhgdomk) and click **Add to Chrome**. Edge first asks you to allow extensions from other stores.
+2. Pin PhishLens: click the puzzle icon in the toolbar, then the pin next to PhishLens.
+3. Open or reload your Gmail or Outlook tab. A **Scan with PhishLens** button appears next to the subject of an open email.
+
+## Chrome, Edge, Brave: from a zip
+
+If you'd rather not use the store, load the release by hand:
 
 1. Open the [latest release](https://github.com/AnzouK/PhishLens/releases/latest), download `PhishLens-extension-<version>.zip` (for example `PhishLens-extension-2.2.0.zip`) and unzip it.
 2. Go to `chrome://extensions` (`edge://extensions` in Edge).
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and select the unzipped folder.
-5. Pin PhishLens: click the puzzle icon in the toolbar, then the pin next to PhishLens.
-6. Open or reload your Gmail or Outlook tab. A **Scan with PhishLens** button appears next to the subject of an open email.
+5. Pin PhishLens and open or reload your Gmail or Outlook tab, as above.
 
 ## Firefox
 
@@ -23,6 +30,8 @@ Firefox removes a temporary add-on when it closes, so load it again after a rest
 No account and no setting are needed: PhishLens uses the hosted server, PhishLens Cloud, by default. Before your first scan, a short privacy notice explains what is sent; press **Got it**. See [Settings](Settings) to use your own server instead.
 
 ## Update to a new version
+
+From the Chrome Web Store, updates install by themselves; the store can take a few days to offer a new release. With a zip or in Firefox:
 
 1. Download and unzip the new release.
 2. In Chrome: replace the files of the old folder with the new ones, then click the reload arrow on the PhishLens card in `chrome://extensions`. In Firefox: load the new zip with **Load Temporary Add-on**.

@@ -6,7 +6,7 @@ This wiki is for people who use PhishLens. Developers will find the architecture
 
 ## Start here
 
-1. [Install PhishLens](Installation)
+1. [Install PhishLens](Installation): from the [Chrome Web Store](https://chromewebstore.google.com/detail/phishlens/bdglgccdgjdccemlnfpjlocfonhgdomk), or from a zip
 2. [Use it in Gmail](Using-PhishLens-in-Gmail) or [in Outlook](Using-PhishLens-in-Outlook)
 3. [Read a verdict](Reading-a-verdict)
 
